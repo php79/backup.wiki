@@ -1,5 +1,10 @@
 # PHP79 Backup
 
+## v1.0.1 중요 개선 사항
+
+- 월단위 백업인 rsnapshot monthly 가 실행되지 않는 문제 해결 https://github.com/php79/backup/issues/4
+ - 2016-11-05 이전에 php79 backup 을 설치하신 분은 반드시 위 링크를 참고하여, 백업 스케쥴 설정을 수정해주세요.
+
 ## 운영 개선 사례
 
 - 작은 파일이 수백만게 이상일 경우, rsnapshot 증분 백업의 실행이 완료되지 않던 현상 https://github.com/php79/backup/issues/3#issuecomment-251783894
