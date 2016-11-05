@@ -5,6 +5,7 @@
 - 월단위 백업인 rsnapshot monthly 가 실행되지 않는 문제 해결 https://github.com/php79/backup/issues/4
 
 > 2016-11-05 이전에 php79 backup 을 설치하신 분은 반드시 위 링크를 참고하여, 백업 스케쥴 설정을 수정해주세요.
+> '로컬 증분 백업, 원격 증분 백업'에만 해당되며, '로컬 풀 백업'은 rsnapshot 을 사용하지 않습니다.
 
 ## 운영 개선 사례
 
