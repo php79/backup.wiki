@@ -16,3 +16,4 @@
 ## FAQ
 
 - [원격 증분 백업시 원격지의 디비 백업이 저장되는 위치](remote-incremental-backup-mysqldump-directory)
+- [증분 백업 복구시 날짜별 디렉토리 확인](https://github.com/php79/backup/issues/5#issuecomment-317989367)
